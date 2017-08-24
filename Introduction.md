@@ -3,4 +3,3 @@
 * Created: 02/01/2017
 * Latest update: 02/01/2017
 * by: saihoai
-* https://themeforest.net/item/b-trends-ecommerce-multipurpose-wordpress/19700266
